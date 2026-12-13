@@ -1,10 +1,32 @@
 # 2626-FP-CHILA-JOSE
 
-## Semana 2
+## Nombre del estudiante
 
-Programa b醩ico de Programaci髇 Orientada a Objetos en Python.
+Jos茅 Chila
 
-- Archivo: [Semana 2/producto.py](Semana%202/producto.py)
-- Clase: `Producto`
-- Objetos creados: `producto1` y `producto2`
+## Descripci贸n
+
+Este proyecto presenta dos implementaciones equivalentes para registrar y mostrar la informaci贸n b谩sica de una mascota: nombre, especie y edad.
+
+- `programacion_tradicional/tradicional.py`: utiliza variables, funciones y entrada de datos por teclado. No emplea clases ni objetos.
+- `programacion_poo/mascota.py`: define la clase `Mascota`, sus atributos y sus m茅todos `mostrar_informacion()` y `hacer_sonido()`.
+- `programacion_poo/main.py`: crea dos objetos de la clase `Mascota`, ejecuta sus m茅todos y muestra sus resultados.
+
+## Ejecuci贸n
+
+### Programaci贸n tradicional
+
+```bash
+python programacion_tradicional/tradicional.py
+```
+
+### Programaci贸n orientada a objetos
+
+```bash
+python programacion_poo/main.py
+```
+
+## Reflexi贸n
+
+La programaci贸n tradicional organiza el problema mediante funciones y variables; es directa para soluciones peque帽as, pero puede ser menos clara cuando crecen los datos y las operaciones relacionadas. La programaci贸n orientada a objetos agrupa informaci贸n y comportamiento dentro de una clase. Los objetos permiten reutilizar la estructura, mantener el c贸digo organizado y representar entidades del mundo real de manera m谩s clara. Para este problema ambas soluciones funcionan, aunque POO ofrece mayor escalabilidad y abstracci贸n.
 
