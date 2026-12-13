@@ -1,5 +1,7 @@
 # 2626-FP-CHILA-JOSE
 
+## Semana 3
+
 ## Nombre del estudiante
 
 José Chila
@@ -26,7 +28,4 @@ python programacion_tradicional/tradicional.py
 python programacion_poo/main.py
 ```
 
-## Reflexión
-
-La programación tradicional organiza el problema mediante funciones y variables; es directa para soluciones pequeñas, pero puede ser menos clara cuando crecen los datos y las operaciones relacionadas. La programación orientada a objetos agrupa información y comportamiento dentro de una clase. Los objetos permiten reutilizar la estructura, mantener el código organizado y representar entidades del mundo real de manera más clara. Para este problema ambas soluciones funcionan, aunque POO ofrece mayor escalabilidad y abstracción.
 
