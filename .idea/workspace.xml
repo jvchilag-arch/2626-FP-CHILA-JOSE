@@ -1,0 +1,291 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="ALL" />
+  </component>
+  <component name="BackgroundAgentGlobalSettings">
+    <option name="selectedModelId" value="auto" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="b446a0d1-0a47-4aba-abb1-88a6a6e223a7" name="Changes" comment="Tarea semana 15: registro de productos usando diccionario">
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Semana 4 POO/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Semana 4 POO/restaurante_app/main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Semana 4 POO/restaurante_app/modelos/cliente.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Semana 4 POO/restaurante_app/modelos/producto.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Semana 4 POO/restaurante_app/servicios/restaurante.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="CopilotPersistence">
+    <persistenceIdMap>
+      <entry key="_C:/Users/Lenovo/PycharmProjects/2626-FP-CHILA-JOSE" value="3Ixs4WM3C4UyEaRxaTij1KlvWzm" />
+    </persistenceIdMap>
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;josevictorchilagonzalez&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/jvchilag-arch/2626-FP-CHILA-JOSE.git&quot;,
+    &quot;accountId&quot;: &quot;e3e0b8fa-447b-45bd-8010-433cdc3aa925&quot;
+  }
+}</component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0000000002495417" />
+      <entry key="MS500" value="1.0120073662557623" />
+      <entry key="S2" value="1.3841032690366353" />
+      <entry key="S5" value="2.5010619397935305" />
+      <entry key="S10" value="5.695522526670985" />
+      <entry key="S30" value="18.73574189795483" />
+      <entry key="S60" value="28.658020469087358" />
+      <entry key="M2" value="37.20685655956344" />
+      <entry key="M5" value="53.093483656082014" />
+      <entry key="M10" value="75.41093261085909" />
+      <entry key="M15" value="90.99018200474025" />
+      <entry key="M30" value="129.0129299369908" />
+      <entry key="H1" value="203.75510501856093" />
+      <entry key="H2" value="304.13117649632915" />
+      <entry key="H4" value="392.3600925995845" />
+      <entry key="D1" value="498.8973144871802" />
+      <entry key="W1" value="521.1583716429255" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="4.51738397366385E-206" />
+      <entry key="S30" value="3.5614676380843407E-69" />
+      <entry key="S60" value="5.967941430276328E-35" />
+      <entry key="M2" value="7.776022281969635E-18" />
+      <entry key="M5" value="1.7177999798088912E-7" />
+      <entry key="M10" value="6.26524103488202E-4" />
+      <entry key="M15" value="0.010700480886101817" />
+      <entry key="M30" value="0.21371091302603687" />
+      <entry key="H1" value="1.071319621356856" />
+      <entry key="H2" value="2.4978140468589465" />
+      <entry key="H4" value="3.85666914316368" />
+      <entry key="D1" value="5.570997112246001" />
+      <entry key="W1" value="5.936671886936062" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.01277971966500752" />
+      <entry key="MS500" value="0.42023710553167515" />
+      <entry key="S2" value="1.053520715438235" />
+      <entry key="S5" value="2.2002707082229516" />
+      <entry key="S10" value="5.432558437539426" />
+      <entry key="S30" value="18.58718547583485" />
+      <entry key="S60" value="28.564762158772226" />
+      <entry key="M2" value="37.15040841086116" />
+      <entry key="M5" value="53.05845725190774" />
+      <entry key="M10" value="75.38364868311095" />
+      <entry key="M15" value="90.97727919885273" />
+      <entry key="M30" value="129.20758221838372" />
+      <entry key="H1" value="204.80840455902157" />
+      <entry key="H2" value="306.61399748254286" />
+      <entry key="H4" value="396.20660481417104" />
+      <entry key="D1" value="504.4660814959808" />
+      <entry key="W1" value="527.0947088917668" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 5,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3Iq1KfSZNzIB81ZWUOgQehZAMUE" />
+  <component name="ProjectSessionTemplates">
+    <option name="panelTemplate">
+      <template>
+        <option name="modeId" value="Agent" />
+        <option name="model">
+          <model>
+            <option name="modelType" value="builtin_id" />
+            <option name="modelValue" value="auto" />
+          </model>
+        </option>
+        <option name="targetType" value="BACKGROUND" />
+        <option name="worktreeMode" value="WORKSPACE" />
+      </template>
+    </option>
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.Reserva_cine.executor": "Run",
+    "Python.registro_productos.executor": "Run",
+    "Python.tradicional.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "copilot.chat.legacySessionMetadata.migrated": "true",
+    "git-widget-placeholder": "main",
+    "junie.onboarding.icon.badge.shown": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "vcs.Git",
+    "to.speed.mode.migration.done": "true"
+  }
+}]]></component>
+  <component name="RunManager" selected="Python.tradicional">
+    <configuration name="registro_productos" type="PythonConfigurationType" factoryName="Python" nameIsGenerated="true">
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="SDK_NAME" value="~\PycharmProjects\2626-FP-CHILA-JOSE\.venv" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/Semana 15" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <module name="" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Semana 15/registro_productos.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="tradicional" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="2626-FP-CHILA-JOSE" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/programacion_tradicional" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/programacion_tradicional/tradicional.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Python.tradicional" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-821f704e66d9-5bd6d13a2a75-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-262.9437.214" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="b446a0d1-0a47-4aba-abb1-88a6a6e223a7" name="Changes" comment="" />
+      <created>1788477222299</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1788477222299</updated>
+      <workItem from="1788477223309" duration="1361000" />
+      <workItem from="1788481082791" duration="6392000" />
+      <workItem from="1788615362658" duration="518000" />
+      <workItem from="1788711980642" duration="4379000" />
+      <workItem from="1788717170774" duration="1209000" />
+      <workItem from="1788806623520" duration="1935000" />
+      <workItem from="1789083972561" duration="2627000" />
+      <workItem from="1789092057480" duration="1232000" />
+      <workItem from="1790171480106" duration="16000" />
+      <workItem from="1790171514945" duration="10000" />
+    </task>
+    <task id="LOCAL-00001" summary="sincronizacion tarea semana 10 y 11">
+      <option name="closed" value="true" />
+      <created>1788477799928</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1788477799928</updated>
+    </task>
+    <task id="LOCAL-00002" summary="&quot;Agregar programa de reservade cine&quot;">
+      <option name="closed" value="true" />
+      <created>1788714250863</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1788714250864</updated>
+    </task>
+    <task id="LOCAL-00003" summary="Tarea semana 15: registro de productos usando diccionario">
+      <option name="closed" value="true" />
+      <created>1790172494789</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1790172494789</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="sincronizacion tarea semana 10 y 11" />
+    <MESSAGE value="&quot;Agregar programa de reservade cine&quot;" />
+    <MESSAGE value="Agregar a la semana 15 lista, conjunto o diccionario" />
+    <MESSAGE value="Tarea semana 15: registro de productos usando diccionario" />
+    <option name="LAST_COMMIT_MESSAGE" value="Tarea semana 15: registro de productos usando diccionario" />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/2626_FP_CHILA_JOSE$Reserva_cine.coverage" NAME="Reserva_cine Coverage Results" MODIFIED="1788714503097" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Semana 12" />
+  </component>
+</project>
